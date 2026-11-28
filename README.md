@@ -22,7 +22,7 @@
 
 ## Быстрый старт
 
-1. Откройте страницу плеера в браузере: `[Waveshelf](https://peinmaiki.github.io/Waveshelf/)`.
+1. Откройте страницу плеера в браузере: [Waveshelf](https://peinmaiki.github.io/Waveshelf/)` - https://peinmaiki.github.io/Waveshelf/`.
 2. Включите трек из поиска или импортируйте плейлист на вкладке «Подключения».
 3. При желании войдите в Spotify (инструкция ниже).
 
