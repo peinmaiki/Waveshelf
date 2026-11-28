@@ -538,8 +538,8 @@ ul.list:empty::after{content:"Здесь пока пусто";display:block;padd
         <p class="sub">Войдите в аккаунт, чтобы импортировать плейлисты и слушать полные треки (Нужна подписка на музыкальный сервис для стабильной работы).</p>
         <div class="card" style="margin-bottom:12px">
           <b><i style="background:#1db954"></i>Spotify (полные треки, нужен Premium)</b>
-          <p>1) Создайте приложение перейдя по ссылке: https://developer.spotify.com/dashboard, после включите функцию Web Playback SDK. ㅤ
-            2) Добавьте в приложении Redirect URI: <code id="spRedir"></code>.  ㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+          <p>1) Создайте приложение перейдя по ссылке: https://developer.spotify.com/dashboard, после включите функцию Web Playback SDK. ㅤㅤㅤㅤㅤ
+            2) Добавьте в приложении Redirect URI: <code id="spRedir"></code>.  ㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
             3) Вставьте в сервис Client ID и нажмите «Войти».</p>
           <div class="inline"><input id="spId" type="text" placeholder="Client ID приложения Spotify" aria-label="Client ID Spotify" style="flex:1 1 240px"><button type="button" class="btn" id="spLoginBtn">Войти в Spotify</button><button type="button" class="btn" id="spOut">Выйти</button></div>
           <p id="spStat" style="margin:0"></p>
@@ -1759,7 +1759,7 @@ function afterImport(n,name){note('Готово: добавлено треков
 function b64u(b){return btoa(String.fromCharCode.apply(null,new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
 var REDIR=location.origin+location.pathname.replace(/index\.html$/,'');
 var SPSC='streaming user-read-email user-read-private user-modify-playback-state user-read-playback-state playlist-read-private playlist-read-collaborative user-library-read';
-function spErr(e){if(e===401)return'сессия истекла: нажмите «Выйти» и войдите заново';if(e===403)return'доступ запрещён (403). ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤПроверьте: 1) ваш аккаунт добавлен в User Management приложения на developer.spotify.com (Dev Mode: до 5 человек), 2) у владельца приложения Premium, ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ3) нажмите «Выйти» и войдите заново, чтобы выдать все разрешения';if(e===404)return'эндпоинт недоступен (404)';if(e===429)return'слишком много запросов (429), подождите минуту';return String(e)}
+function spErr(e){if(e===401)return'сессия истекла: нажмите «Выйти» и войдите заново';if(e===403)return'доступ запрещён (403). ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤПроверьте: 1) ваш аккаунт добавлен в User Management приложения на developer.spotify.com (Dev Mode: до 5 человек),ㅤ2) у владельца приложения Premium, ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ3) нажмите «Выйти» и войдите заново, чтобы выдать все разрешения';if(e===404)return'эндпоинт недоступен (404)';if(e===429)return'слишком много запросов (429), подождите минуту';return String(e)}
 function spLogged(){return!!(SPC&&SPC.rt&&SPC.v===2)}
 function spStatus(){var o=$('#spStat');if(o)o.textContent=spLogged()?'Вход выполнен. Полные треки играют через Spotify (нужен Premium).':'Вход не выполнен.'}
 async function spLogin(){
