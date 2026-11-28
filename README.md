@@ -8,7 +8,7 @@
 
 Личный музыкальный плеер в одном файле: каталог, плейлисты, умная волна, тексты песен с переводом и подключение музыкальных сервисов. Работает прямо в браузере, без сервера и установки.
 
-[![Открыть плеер](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%BF%D0%BB%D0%B5%D0%B5%D1%80-ffb347?style=for-the-badge&labelColor=0b0d14)](https://peinmaiki.github.io/)
+[![Открыть плеер](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%BF%D0%BB%D0%B5%D0%B5%D1%80-ffb347?style=for-the-badge&labelColor=0b0d14)]([https://peinmaiki.github.io/](https://peinmaiki.github.io/Waveshelf/))
 [![Поддержать](https://img.shields.io/badge/%E2%99%A5%20%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C-ff5e7e?style=for-the-badge&labelColor=0b0d14)](https://www.donationalerts.com/r/pein_maiki)
 
 ![Один файл](https://img.shields.io/badge/один_файл-index.html-6c5ce7?style=flat-square)
@@ -25,19 +25,19 @@
 
 <div align="center">
 
-<img src="screenshots/wave.jpg" alt="Моя волна" width="100%">
+<img src="assets/wave.jpg" alt="Моя волна" width="100%">
 
 <sub><b>Моя волна.</b> Подборка треков под настроение, время суток и ваши лайки.</sub>
 
 <br><br>
 
-<img src="screenshots/search.jpg" alt="Общий поиск" width="100%">
+<img src="assets/search.jpg" alt="Общий поиск" width="100%">
 
 <sub><b>Общий поиск.</b> Треки, альбомы, артисты и плейлисты подключённых сервисов.</sub>
 
 <br><br>
 
-<img src="screenshots/lyrics.jpg" alt="Текст песни" width="100%">
+<img src="assets/lyrics.jpg" alt="Текст песни" width="100%">
 
 <sub><b>Текст песни.</b> Плавная подсветка строк, перевод на русский и вкладка «Настройка» с оформлением.</sub>
 
