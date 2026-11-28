@@ -548,9 +548,9 @@ ul.list:empty::after{content:"Здесь пока пусто";display:block;padd
         </div>
         <div class="card">
           <b><i style="background:#ffcc00"></i>Яндекс Музыка (полные треки, нужна подписка Яндекс Плюс)</b>
-          <p>Вход идёт через OAuth-токен. ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-            1) Нажмите «Войти через Яндекс» и авторизуйтесь. ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-            2) Яндекс перенаправит вас на music.yandex.ru, а в адресной строке будет ссылка с access_token=….ㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+          <p>Вход идёт через OAuth-токен. ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+            1) Нажмите «Войти через Яндекс» и авторизуйтесь. ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+            2) Яндекс перенаправит вас на music.yandex.ru, а в адресной строке будет ссылка с access_token=….ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
             3) Скопируйте всю ссылку целиком, вставьте в текстовую ячейку ниже и нажмите «Подключить». ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
             Важно: Токен даёт доступ к аккаунту, никому его не показывайте!</p>
           <div class="inline"><button type="button" class="btn" id="ymLogin">Войти через Яндекс</button><input id="ymTok" type="password" placeholder="Ссылка после входа или токен" aria-label="Токен Яндекс Музыки" style="flex:1 1 240px"><button type="button" class="btn" id="ymGo">Подключить</button><button type="button" class="btn" id="ymOut">Выйти</button></div>
@@ -1759,7 +1759,7 @@ function afterImport(n,name){note('Готово: добавлено треков
 function b64u(b){return btoa(String.fromCharCode.apply(null,new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
 var REDIR=location.origin+location.pathname.replace(/index\.html$/,'');
 var SPSC='streaming user-read-email user-read-private user-modify-playback-state user-read-playback-state playlist-read-private playlist-read-collaborative user-library-read';
-function spErr(e){if(e===401)return'сессия истекла: нажмите «Выйти» и войдите заново';if(e===403)return'доступ запрещён (403). ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤПроверьте: 1) ваш аккаунт добавлен в User Management приложения на developer.spotify.com (Dev Mode: до 5 человек),ㅤㅤ2) у владельца приложения Premium, ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ3) нажмите «Выйти» и войдите заново, чтобы выдать все разрешения';if(e===404)return'эндпоинт недоступен (404)';if(e===429)return'слишком много запросов (429), подождите минуту';return String(e)}
+function spErr(e){if(e===401)return'сессия истекла: нажмите «Выйти» и войдите заново';if(e===403)return'доступ запрещён (403). ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤПроверьте: 1) ваш аккаунт добавлен в User Management приложения на developer.spotify.com (Dev Mode: до 5 человек), 2) у владельца приложения Premium, ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ3) нажмите «Выйти» и войдите заново, чтобы выдать все разрешения';if(e===404)return'эндпоинт недоступен (404)';if(e===429)return'слишком много запросов (429), подождите минуту';return String(e)}
 function spLogged(){return!!(SPC&&SPC.rt&&SPC.v===2)}
 function spStatus(){var o=$('#spStat');if(o)o.textContent=spLogged()?'Вход выполнен. Полные треки играют через Spotify (нужен Premium).':'Вход не выполнен.'}
 async function spLogin(){
