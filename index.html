@@ -538,9 +538,9 @@ ul.list:empty::after{content:"Здесь пока пусто";display:block;padd
         <p class="sub">Войдите в аккаунт, чтобы импортировать плейлисты и слушать полные треки (Нужна подписка на музыкальный сервис для стабильной работы).</p>
         <div class="card" style="margin-bottom:12px">
           <b><i style="background:#1db954"></i>Spotify (полные треки, нужен Premium)</b>
-          <p>1) Создайте приложение перейдя по ссылке: https://developer.spotify.com/dashboard, после включите функцию Web Playback SDK. ㅤㅤㅤㅤㅤㅤ
-            2) Добавьте в приложении Redirect URI: <code id="spRedir"></code>.  ㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-            3) Вставьте в сервис Client ID и нажмите «Войти».</p>
+          <p>1) Создайте приложение перейдя по ссылке: https://developer.spotify.com/dashboard, после включите функцию Web Playback SDK.</p>
+            <p>2) Добавьте в приложении Redirect URI: <code id="spRedir"></code>.</p>
+            <p>3) Вставьте в сервис Client ID и нажмите «Войти».</p>
           <div class="inline"><input id="spId" type="text" placeholder="Client ID приложения Spotify" aria-label="Client ID Spotify" style="flex:1 1 240px"><button type="button" class="btn" id="spLoginBtn">Войти в Spotify</button><button type="button" class="btn" id="spOut">Выйти</button></div>
           <p id="spStat" style="margin:0"></p>
           <div class="inline"><button type="button" class="btn" id="spLiked">Импортировать «Любимые треки»</button></div>
@@ -548,11 +548,11 @@ ul.list:empty::after{content:"Здесь пока пусто";display:block;padd
         </div>
         <div class="card">
           <b><i style="background:#ffcc00"></i>Яндекс Музыка (полные треки, нужна подписка Яндекс Плюс)</b>
-          <p>Вход идёт через OAuth-токен. ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-            1) Нажмите «Войти через Яндекс» и авторизуйтесь. ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-            2) Яндекс перенаправит вас на music.yandex.ru, а в адресной строке будет ссылка с access_token=….ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-            3) Скопируйте всю ссылку целиком, вставьте в текстовую ячейку ниже и нажмите «Подключить». ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-            Важно: Токен даёт доступ к аккаунту, никому его не показывайте!</p>
+          <p>Вход идёт через OAuth-токен.</p>
+            <p>1) Нажмите «Войти через Яндекс» и авторизуйтесь.</p>
+            <p>2) Яндекс перенаправит вас на music.yandex.ru, а в адресной строке будет ссылка с access_token=….</p>
+            <p>3) Скопируйте всю ссылку целиком, вставьте в текстовую ячейку ниже и нажмите «Подключить».</p>
+            <p>Важно: Токен даёт доступ к аккаунту, никому его не показывайте!</p>
           <div class="inline"><button type="button" class="btn" id="ymLogin">Войти через Яндекс</button><input id="ymTok" type="password" placeholder="Ссылка после входа или токен" aria-label="Токен Яндекс Музыки" style="flex:1 1 240px"><button type="button" class="btn" id="ymGo">Подключить</button><button type="button" class="btn" id="ymOut">Выйти</button></div>
           <label class="sub" style="margin:0;display:flex;gap:8px;align-items:center"><input type="checkbox" id="ymKeep" checked><span>Запомнить вход на этом устройстве</span></label>
           <input id="ymPx" type="text" placeholder="Свой прокси для API Яндекса, если браузер блокирует запросы (CORS): https://…/?url=" aria-label="Прокси для API Яндекса" hidden style="display:none">
